@@ -44,7 +44,7 @@ It connects riders with motorized rickshaw drivers. The platform includes intera
 
 ## 📬 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Michael%20Mora-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/michaelgmora)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Michael%20Mora-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/michaelmorarivera)
 [![Email](https://img.shields.io/badge/Email-michaelgabriel.morarivera2%40gmail.com-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:michaelgabriel.morarivera@gmail.com)
 
 ---
