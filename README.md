@@ -29,7 +29,7 @@
 Responsive personal portfolio built to showcase my projects, skills, and growth as a developer.
 Built with HTML, CSS, and JavaScript, with a focus on clean layout and mobile-friendly design.
 
-[Live Demo](https://mikegmora.github.io/portfolio/) | [Code](https://github.com/mikegmora/portfolio)
+[Live Demo](https://portfolio.michaelmora.dev/) | [Code](https://github.com/mikegmora/portfolio)
 
 ## 📱 Mobile App Projects
 
@@ -38,14 +38,14 @@ Built with HTML, CSS, and JavaScript, with a focus on clean layout and mobile-fr
 Java-based Android app with a futuristic interface and a strong visual identity.
 It connects riders with motorized rickshaw drivers. The platform includes interactive dashboards, a digital wallet, and trip management.
 
-[Code](https://github.com/mikegmora/caponera)
+[Live Site](https://viajaconcapo.com/)
 
 ---
 
 ## 📬 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Michael%20Mora-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/michaelmorarivera)
-[![Email](https://img.shields.io/badge/Email-michaelgabriel.morarivera2%40gmail.com-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:michaelgabriel.morarivera@gmail.com)
+[![Email](https://img.shields.io/badge/Email-michaelmora.dev%40gmail.com-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:michaelmora.dev@gmail.com)
 
 ---
 
